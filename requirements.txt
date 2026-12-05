@@ -1,0 +1,3 @@
+# Runtime: only the Python standard library (Tkinter) + FFmpeg.
+# Optional: drag & drop of files/folders onto the window
+tkinterdnd2>=0.3.0
